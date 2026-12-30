@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Aura Atelier</string>
+    <string name="brand_tagline">ARCHITECTURAL APPAREL</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_explore">Studio</string>
+    <string name="nav_bag">Bag</string>
+    <string name="nav_orders">Orders</string>
+    <string name="cta_inspect_3d">Inspect 3D</string>
+    <string name="cta_add_to_bag">Add to Bag</string>
+    <string name="cta_buy_now">Express Checkout</string>
+    <string name="cta_place_order">Confirm &amp; Pay</string>
+    <string name="promo_hint">Try code AURA15 for 15% off</string>
+    <string name="badge_4k">4K STUDIO</string>
+    <string name="badge_3d">3D TILT</string>
+</resources>
